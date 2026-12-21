@@ -1,5 +1,11 @@
 # Changelog
 
+## [2.0.2](https://github.com/davidsneighbour/release-config/compare/v2.0.1...v2.0.2) (2026-12-21)
+
+### Build
+
+* **deps:** update dependencies ([3e6603d](https://github.com/davidsneighbour/release-config/commit/3e6603da1b62d6809ae9b173514202ce5b1f4fb1))
+
 ## [2.0.1](https://github.com/davidsneighbour/release-config/compare/v2.0.0...v2.0.1) (2026-10-26)
 
 ### Build

@@ -5,12 +5,12 @@ authors:
     given-names: "Patrick"
     orcid: "https://orcid.org/0000-0001-6250-2135"
 title: "@dnbhq/release-config"
-version: v2.0.1
-date-released: 2026-10-27
+version: v2.0.2
+date-released: 2026-12-21
 url: "https://github.com/davidsneighbour/release-config"
 repository-code: "https://github.com/davidsneighbour/release-config"
 license: "MIT"
-commit: 641724d37a1a2de8beaa4d0e424c37efd99142e3
+commit: 3e6603da1b62d6809ae9b173514202ce5b1f4fb1
 keywords:
   - release-it
   - dnbhq
