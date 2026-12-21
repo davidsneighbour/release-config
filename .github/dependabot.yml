@@ -1,0 +1,44 @@
+################################################################################
+# https://docs.github.com/en/code-security/dependabot/working-with-dependabot/dependabot-options-reference
+################################################################################
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+      day: friday
+      time: "22:00"
+      timezone: Asia/Bangkok
+    cooldown:
+      default-days: 7
+    assignees:
+      - davidsneighbour
+    target-branch: main
+    open-pull-requests-limit: 999
+    pull-request-branch-name:
+      separator: /
+    labels:
+      - dependencies
+    ignore:
+      # Renovate groups and automerges these packages (see .github/renovate.json5).
+      - dependency-name: "@dnbhq/*"
+      - dependency-name: "@davidsneighbour/*"
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+      day: friday
+      time: "22:00"
+      timezone: Asia/Bangkok
+    cooldown:
+      default-days: 7
+    assignees:
+      - davidsneighbour
+    target-branch: main
+    open-pull-requests-limit: 999
+    pull-request-branch-name:
+      separator: /
+    labels:
+      - dependencies
