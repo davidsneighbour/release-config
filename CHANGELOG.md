@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.3](https://github.com/davidsneighbour/release-config/compare/v2.0.2...v2.0.3) (2026-12-21)
+
+### Fix
+
+* **types:** remove $schema from generated config ([2709b89](https://github.com/davidsneighbour/release-config/commit/2709b890ae19ebf32399e153a7554200ef94b55e))
+
+### Build
+
+* **deps:** add dependabot and renovate configuration ([6119afa](https://github.com/davidsneighbour/release-config/commit/6119afaa2a9b1a1fb39c410f81e55336c6591860))
+* **deps:** fix remaining npm audit findings ([1ef25d4](https://github.com/davidsneighbour/release-config/commit/1ef25d4e98304db8a3e0d71e0bb688386fd5a933)), closes [#2](https://github.com/davidsneighbour/release-config/issues/2)
+
 ## [2.0.2](https://github.com/davidsneighbour/release-config/compare/v2.0.1...v2.0.2) (2026-12-21)
 
 ### Build
