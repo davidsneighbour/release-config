@@ -165,7 +165,6 @@ export function createReleaseConfig(options: ReleaseConfigOptions = {}): Config 
   const githubTokenRef = options.githubTokenRef ?? "GITHUB_TOKEN_CONTENT_PRIVATE";
 
   const baseConfig: Config = {
-    "$schema": "https://unpkg.com/release-it@20/schema/release-it.json",
     quiet: true, // don't print changelog
     hooks: {
       "before:git:release": [CITATION_CFF_HOOK]
